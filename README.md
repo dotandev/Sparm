@@ -32,7 +32,7 @@ npm run start
 
 ```json
 
-# POST /:username
+# POST /:username or /:link
 # Content-Type: application/json
 
 ```
